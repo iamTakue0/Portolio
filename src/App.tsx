@@ -488,10 +488,10 @@ function App() {
       <section id="home" className="hero-section">
         <div className="hero-topline">
           <span className="availability">
-            <i /> Available for new projects
+            <i /> Available for select projects
           </span>
           <span className="hero-index">
-            Independent creative practice · 2025—26
+            Digital systems · operations · product
           </span>
         </div>
         <div className="hero-stage">
@@ -511,7 +511,7 @@ function App() {
             <img
               className="hero-portrait"
               src={siteData.portrait}
-              alt="Generic profile avatar"
+              alt="Takunda Chitambira wearing glasses and headphones"
               fetchPriority="high"
             />
           </div>
@@ -534,8 +534,8 @@ function App() {
           <div className="hero-role hero-detail">
             <p>{siteData.role}</p>
             <span>
-              I design and build thoughtful digital experiences for culture,
-              commerce, and the in-between.
+              I design, build, and guide digital systems that connect product,
+              infrastructure, and real-world execution.
             </span>
           </div>
           <a className="hero-scroll hero-detail" href="#clients">
@@ -596,7 +596,7 @@ function App() {
         <div className="service-explorer">
           <div className="service-copy" aria-live="polite">
             <p className="service-number">
-              {serviceKeys[activeService].index} / 04
+              {serviceKeys[activeService].index} / {String(serviceKeys.length).padStart(2, "0")}
             </p>
             <h3
               key={serviceKeys[activeService].title}
@@ -653,7 +653,7 @@ function App() {
               ))}
             </div>
             <span className="visual-caption">
-              01 — 04&nbsp;&nbsp; / &nbsp;&nbsp;
+              01 — {String(serviceKeys.length).padStart(2, "0")}&nbsp;&nbsp; / &nbsp;&nbsp;
               {serviceKeys[activeService].title}
             </span>
           </div>
@@ -745,11 +745,16 @@ function App() {
           </div>
           <aside className="tools-panel">
             <p className="section-label">/ TOOLS I USE</p>
-            <ul className="tools-list">
-              {siteData.tools.map((tool) => (
-                <li key={tool}>{tool}</li>
+            <div className="tools-columns">
+              {[siteData.tools, siteData.additionalTools].map((tools, index) => (
+                <ul className="tools-list" key={index}>
+                  {tools.map((tool) => (
+                    <li key={tool}>{tool}</li>
+                  ))}
+                </ul>
               ))}
-            </ul>
+            </div>
+            <p className="tools-more">+ more...</p>
             <p className="tools-note">
               The right tool is the one that helps the idea get there.
             </p>
@@ -914,13 +919,13 @@ function App() {
         <div className="contact-layout">
           <div className="contact-intro">
             <h2 className="display-heading">
-              LET’S CREATE SOMETHING
+              LET’S BUILD SOMETHING
               <br />
-              WORTH REMEMBERING<span>.</span>
+              THAT LASTS<span>.</span>
             </h2>
             <p>
-              Have a big thought, a small question, or a project that needs a
-              good collaborator? I’d love to hear about it.
+              Whether it’s a digital experience, a system that needs structure,
+              or a website that needs to work harder, I’d love to help shape it.
             </p>
             <a className="contact-email" href={`mailto:${siteData.email}`}>
               {siteData.email}

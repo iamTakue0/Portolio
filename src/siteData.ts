@@ -1,12 +1,11 @@
 export const siteData = {
   name: "Takunda Chitambira",
-  shortName: "Takunda",
   preloaderText: "Hi Im Takunda.C Chitambira",
-  role: "Developer & Digital Creator",
+  role: "Developer • Network Engineer • Operations Lead",
   location: "Zimbabwe",
   timeZone: "Africa/Harare",
   email: "Takunda_Chitambira@proton.me",
-  portrait: "/default-profile.svg",
+  portrait: "/20261106_083359.jpg",
   brands: [
     "FORME",
     "KINFIELD",
@@ -36,56 +35,61 @@ export const siteData = {
   ],
   services: [
     {
-      key: "digital",
+      key: "network",
       index: "01",
-      title: "UI / UX Design",
-      short: "Digital products with clarity and character.",
+      title: "Network Engineering",
       detail:
-        "I turn complex product ideas into clear, considered journeys. Research, structure, interaction, and visual language work together from the first wireframe to the final handoff.",
+        "I design, configure, and support resilient network systems that keep teams connected, services reliable, and infrastructure ready to scale without friction.",
       image:
-        "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=85",
+        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85",
     },
     {
-      key: "web",
+      key: "ops",
       index: "02",
-      title: "Web Development",
-      short: "Fast, responsive builds with a human feel.",
+      title: "Operations & Team Leadership",
       detail:
-        "Thoughtful front-end engineering brings the design to life: accessible, responsive, and tuned for performance without losing the small details that make an experience memorable.",
+        "I turn ideas into operational clarity, aligning people, process, and delivery so work moves with confidence from concept to completion.",
       image:
-        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85",
+        "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
     },
     {
-      key: "brand",
+      key: "digital",
       index: "03",
-      title: "Brand Systems",
-      short: "Distinct identities built to move across media.",
+      title: "Product & Experience Design",
       detail:
-        "From a sharp strategic idea to a flexible visual system, I build brands with enough consistency to be recognised and enough room to keep evolving.",
+        "I shape digital experiences that are clear, intuitive, and built around real user behaviour, from strategy and structure through to final interaction details.",
       image:
         "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
     },
     {
-      key: "motion",
+      key: "web",
       index: "04",
-      title: "Motion & Interaction",
-      short: "Movement that guides, rewards, and tells a story.",
+      title: "Website Development",
       detail:
-        "I use motion with intent: to make state changes clear, direct attention, and give digital spaces a rhythm that feels natural instead of noisy.",
+        "I build fast, thoughtful front-end experiences that turn design intent into smooth, responsive, high-performing websites people actually enjoy using.",
       image:
-        "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=85",
+        "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1200&q=85",
+    },
+    {
+      key: "app",
+      index: "05",
+      title: "App Development",
+      detail:
+        "I build useful applications with intuitive flows, reliable foundations, and the performance to support real-world needs.",
+      image:
+        "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1200&q=85",
     },
   ],
   projects: [
     {
       id: "kinfield",
-      title: "Kinfield / A softer kind of care",
+      title: "Kinfield / Care that feels considered",
       client: "Kinfield",
-      type: "E-commerce · Brand experience",
+      type: "Commerce · Brand experience",
       year: "2025",
       description:
-        "A digital home for a new generation of everyday care. The experience pairs an easy-going identity with a product journey designed to feel personal, helpful, and refreshingly simple.",
-      services: ["Art direction", "UI / UX", "Development"],
+        "A thoughtful digital storefront for a care-led brand, balancing product clarity with a warm, human tone so the experience feels as calming as the products themselves.",
+      services: ["Art direction", "UX design", "Development"],
       tools: ["Figma", "React", "GSAP"],
       image:
         "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1500&q=88",
@@ -94,13 +98,13 @@ export const siteData = {
     },
     {
       id: "northstar",
-      title: "Northstar / A new point of view",
+      title: "Northstar / Storytelling with shape",
       client: "Northstar Studio",
-      type: "Culture · Editorial platform",
+      type: "Editorial · Digital platform",
       year: "2024",
       description:
-        "An editorial platform for independent voices and new ideas. A modular reading experience makes long-form stories feel immersive while staying comfortable and accessible.",
-      services: ["Strategy", "Digital design", "Development"],
+        "A modular editorial experience built for independent voices, bringing long-form storytelling, clear structure, and a smooth reading rhythm into one immersive digital home.",
+      services: ["Strategy", "Design systems", "Development"],
       tools: ["Figma", "TypeScript", "GSAP"],
       image:
         "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1500&q=88",
@@ -109,13 +113,13 @@ export const siteData = {
     },
     {
       id: "common-ground",
-      title: "Common Ground / Good things grow here",
+      title: "Common Ground / A place to gather",
       client: "Common Ground",
-      type: "Hospitality · Digital home",
+      type: "Hospitality · Digital presence",
       year: "2024",
       description:
-        "A warm digital welcome for a neighbourhood food project. The site brings its people, place, and seasonal menu together with a clear path from discovery to the table.",
-      services: ["Identity", "UI / UX", "Web development"],
+        "A welcoming digital presence for a neighborhood food project, bringing place, people, and seasonal menu moments together in a warm and memorable experience.",
+      services: ["Identity", "UX design", "Web development"],
       tools: ["Figma", "React", "Lenis"],
       image:
         "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1500&q=88",
@@ -145,7 +149,8 @@ export const siteData = {
       "Polish, measure, and make sure the finished thing works in the real world.",
     ],
   ],
-  tools: ["Figma", "Photoshop", "Illustrator", "WordPress", "React", "GSAP"],
+  tools: ["Linux", "SSH", "Photoshop", "Illustrator", "VS Code", "Git", "React", "GSAP"],
+  additionalTools: ["VMware", "Microsoft Visio", "SQL", "Bash", "Nginx", "C", "Rust", "Python"],
   experience: [
     {
       company: "Omi Studio",
