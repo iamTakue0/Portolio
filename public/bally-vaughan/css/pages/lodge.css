@@ -1,0 +1,98 @@
+.page-lodge .page-main {
+  display: grid;
+  grid-template-columns: 220px 1.2fr 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.page-lodge .lodge-intro {
+  grid-column: 2 / 4;
+}
+
+.page-lodge .stay-options {
+  grid-column: 2 / 3;
+}
+
+.page-lodge .lodge-itinerary {
+  grid-column: 3 / 4;
+  position: sticky;
+  top: 12px;
+  align-self: start;
+}
+
+.page-lodge .lodge-intro,
+.page-lodge .stay-options,
+.page-lodge .lodge-itinerary {
+  background: #f7fffb;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 18px rgba(18, 74, 61, 0.14);
+}
+
+.page-lodge .stay-options {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.page-lodge .stay-options article {
+  background: #e6f6ef;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.page-lodge .stay-options span { display: inline-block; margin-top: 8px; font-weight: 700; }
+
+.page-lodge .lodge-photos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.page-lodge .lodge-photos img {
+  width: 100%;
+  border-radius: 10px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.page-lodge .navbar2 {
+  position: sticky;
+  top: 12px;
+  border-radius: 18px;
+  background: #0f4f44;
+}
+
+.page-lodge .navbar2 a {
+  border-radius: 999px;
+  background: #f2fffa;
+  color: #0f4f44;
+  font-weight: 600;
+}
+
+.page-lodge .navbar2 a:hover {
+  background: #9fe4cf;
+}
+
+@media (max-width: 900px) {
+  .page-lodge .page-main { grid-template-columns: 1fr; }
+  .page-lodge .lodge-intro,
+  .page-lodge .stay-options,
+  .page-lodge .lodge-itinerary { grid-column: 1 / -1; position: static; }
+}
+
+/* Stronger page identity */
+.page-lodge .lodge-intro,
+.page-lodge .stay-options,
+.page-lodge .lodge-itinerary {
+  border-radius: 18px;
+}
+
+.page-lodge .lodge-intro {
+  border-top: 6px solid #2f7f70;
+}
+
+.page-lodge .stay-options article {
+  border-left: 5px solid #78bea9;
+}

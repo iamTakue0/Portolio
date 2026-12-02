@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bally Vaughan — Wildlife Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="preview.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Bally Vaughan home">
+      <img src="logo1.png" alt="" />
+      <span>Bally Vaughan<br><b>Wildlife Sanctuary</b></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#experience">Experiences</a>
+      <a href="#stay">Stay</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="book" href="#visit">Plan your visit <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="zebras.png" alt="Zebras grazing in golden evening light" />
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Harare, Zimbabwe · 45 minutes from the city</p>
+        <h1>Wild lives.<br><em>Real encounters.</em></h1>
+        <p class="intro">Slow down, get closer to nature, and discover conservation in action at one of Zimbabwe’s most memorable wildlife destinations.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#experience">Explore experiences <span>→</span></a>
+          <a class="text-link" href="#story">Discover our story <span>↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-note">
+        <span>Open today</span>
+        <strong>08:00 — 17:00</strong>
+      </aside>
+    </section>
+
+    <section class="ticker" aria-label="Sanctuary highlights">
+      <span>Animal encounters</span><i>✦</i>
+      <span>Conservation</span><i>✦</i>
+      <span>Day safaris</span><i>✦</i>
+      <span>Lodge stays</span><i>✦</i>
+      <span>Outdoor adventures</span>
+    </section>
+
+    <section class="experiences" id="experience">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Choose your adventure</p>
+          <h2>A wild day, made for you.</h2>
+        </div>
+        <p>From close animal encounters to peaceful river moments, find an experience that brings you into the heart of the sanctuary.</p>
+      </div>
+
+      <div class="experience-grid">
+        <article class="feature-card">
+          <img src="zebras.png" alt="Zebra herd at the sanctuary" />
+          <div class="card-content">
+            <span>01 / Sanctuary</span>
+            <h3>Meet the residents</h3>
+            <p>Guided encounters with the animals you have come to know and love.</p>
+            <a href="#visit">Discover more <b>↗</b></a>
+          </div>
+        </article>
+        <article>
+          <div class="card-top">
+            <span>02 / Safari</span>
+            <b>From $45</b>
+          </div>
+          <h3>Day safari</h3>
+          <p>Follow the bush trails and discover birds, antelope and the wider sanctuary landscape.</p>
+          <a href="#visit" aria-label="View day safari">↗</a>
+        </article>
+        <article id="stay">
+          <div class="card-top">
+            <span>03 / Lodge</span>
+            <b>From $85</b>
+          </div>
+          <h3>Stay at Mwanga</h3>
+          <p>Settle into warm lodge comfort beneath wide skies and wake to the sounds of the bush.</p>
+          <a href="#stay" aria-label="View lodge">↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image"><img src="zebras.png" alt="Zebras in the afternoon sun" /></div>
+      <div class="story-copy">
+        <p class="kicker">Why Bally Vaughan</p>
+        <h2>Every visit helps protect the wild.</h2>
+        <p>Our sanctuary brings people, animals and conservation together—creating meaningful moments while supporting the care of rescued and vulnerable wildlife.</p>
+        <div class="stats">
+          <div><strong>500+</strong><span>Animals rescued</span></div>
+          <div><strong>15</strong><span>Years of care</span></div>
+          <div><strong>12</strong><span>Species supported</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div>
+        <p class="kicker">Plan your visit</p>
+        <h2>Come meet the wild.</h2>
+      </div>
+      <div class="visit-details">
+        <p><span>Location</span>Mwanga Lodge Road, Harare</p>
+        <p><span>Contact</span>+263 77 123 4567</p>
+      </div>
+      <a class="primary" href="mailto:info@ballyvaughan.org">Book an experience <span>↗</span></a>
+    </section>
+  </main>
+
+  <script>
+    const navLinks = [...document.querySelectorAll('.topbar nav a')];
+
+    const setActiveLink = (hash) => {
+      navLinks.forEach((link) => link.classList.toggle('active', link.hash === hash));
+    };
+
+    const updateActive = () => {
+      const marker = window.scrollY + 140;
+      let current = '#home';
+
+      ['home', 'experience', 'stay', 'story', 'visit'].forEach((id) => {
+        const section = document.getElementById(id);
+        if (section && section.offsetTop <= marker) current = `#${id}`;
+      });
+
+      setActiveLink(current);
+    };
+
+    navLinks.forEach((link) => link.addEventListener('click', () => setActiveLink(link.hash)));
+    window.addEventListener('scroll', updateActive, { passive: true });
+    window.addEventListener('resize', updateActive);
+    window.addEventListener('hashchange', updateActive);
+    updateActive();
+  </script>
+</body>
+</html>

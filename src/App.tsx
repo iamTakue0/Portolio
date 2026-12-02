@@ -116,6 +116,7 @@ function App() {
   const [selectedProject, setSelectedProject] = useState<
     (typeof siteData.projects)[number] | null
   >(null);
+  const [previewPage, setPreviewPage] = useState(0);
   const [testimonial, setTestimonial] = useState(0);
   const [localTime, setLocalTime] = useState("");
   const [currentYear, setCurrentYear] = useState("");
@@ -303,20 +304,6 @@ function App() {
           },
         },
       );
-      gsap.utils
-        .toArray<HTMLElement>(".award-card")
-        .forEach((element, index) => {
-          gsap.to(element, {
-            y: index * -22,
-            ease: "none",
-            scrollTrigger: {
-              trigger: ".awards-section",
-              start: "top bottom",
-              end: "bottom top",
-              scrub: 0.6,
-            },
-          });
-        });
     }, rootRef);
 
     let previousScroll = 0;
@@ -679,7 +666,10 @@ function App() {
               data-cursor="VIEW"
               className={`work-card work-card-${index + 1}`}
               key={project.id}
-              onClick={() => setSelectedProject(project)}
+              onClick={() => {
+                setPreviewPage(0);
+                setSelectedProject(project);
+              }}
             >
               <span className="work-image">
                 <img
@@ -796,36 +786,6 @@ function App() {
               </div>
               <span>{item.dates}</span>
               <img src={item.image} alt="" loading="lazy" />
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="awards-section section-pad">
-        <div className="section-heading" data-reveal>
-          <div>
-            <p className="section-label">/ AWARDS & NOTES</p>
-            <span className="ghost-word" aria-hidden="true">
-              RECOGNITION
-            </span>
-          </div>
-          <p className="section-aside">
-            A nod from people whose work I admire.
-          </p>
-        </div>
-        <div className="awards-grid">
-          {siteData.awards.map((award) => (
-            <article
-              className="award-card"
-              key={`${award.title}-${award.year}`}
-            >
-              <div className="award-top">
-                <span>{award.year}</span>
-                <ArrowUpRight size={15} />
-              </div>
-              <h3>{award.title}</h3>
-              <p>{award.award}</p>
-              <small>{award.description}</small>
             </article>
           ))}
         </div>
@@ -1044,6 +1004,7 @@ function App() {
       {selectedProject && (
         <div
           className="case-overlay"
+          data-lenis-prevent
           role="dialog"
           aria-modal="true"
           aria-labelledby="case-title"
@@ -1080,9 +1041,51 @@ function App() {
                 <span>8 weeks</span>
               </div>
             </div>
-            <div className="case-image">
-              <img src={selectedProject.image} alt={selectedProject.imageAlt} />
-            </div>
+            {"previewPages" in selectedProject && selectedProject.previewPages ? (
+              <div className="project-preview">
+                <div className="preview-browser-bar">
+                  <div className="preview-dots" aria-hidden="true">
+                    <i /><i /><i />
+                  </div>
+                  <div className="preview-address">
+                    {selectedProject.id === "bally-vaughan" ? "ballyvaughan.org" : "kreamorn.co.zw"} / {selectedProject.previewPages[previewPage].file}
+                  </div>
+                  <a
+                    className="preview-open"
+                    href={`/${selectedProject.id}/${selectedProject.previewPages[previewPage].file}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Open preview in a new tab"
+                  >
+                    <ArrowUpRight size={13} />
+                  </a>
+                </div>
+                <div className="preview-pages" role="tablist" aria-label="Preview pages">
+                  {selectedProject.previewPages.map((page, index) => (
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected={previewPage === index}
+                      className={previewPage === index ? "preview-page-active" : ""}
+                      key={page.file}
+                      onClick={() => setPreviewPage(index)}
+                    >
+                      {page.label}
+                    </button>
+                  ))}
+                </div>
+                <div className="preview-viewport">
+                  <iframe
+                    title={`Preview of ${selectedProject.client} ${selectedProject.previewPages[previewPage].label} page`}
+                    src={`/${selectedProject.id}/${selectedProject.previewPages[previewPage].file}`}
+                  />
+                </div>
+              </div>
+            ) : (
+              <div className="case-image">
+                <img src={selectedProject.image} alt={selectedProject.imageAlt} />
+              </div>
+            )}
             <a
               className="lime-pill"
               href="#contact"

@@ -1,0 +1,89 @@
+.page-volunteers .page-main {
+  display: grid;
+  grid-template-columns: 220px 1fr 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.page-volunteers .vol-intro {
+  grid-column: 2 / 4;
+}
+
+.page-volunteers .role-board {
+  grid-column: 3 / 4;
+}
+
+.page-volunteers .application-path {
+  grid-column: 2 / 3;
+}
+
+.page-volunteers .vol-intro,
+.page-volunteers .role-board,
+.page-volunteers .application-path {
+  background: #fbf8ff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 18px rgba(79, 56, 116, 0.14);
+}
+
+.page-volunteers .role-board {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.page-volunteers .role-board article {
+  background: #ede4fb;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.page-volunteers .application-path {
+  border-top: 6px solid #8e76bb;
+}
+
+.page-volunteers .application-path img {
+  width: 100%;
+  margin-top: 12px;
+  border-radius: 10px;
+  height: 250px;
+  object-fit: cover;
+}
+
+.page-volunteers .navbar2 {
+  background: #3c2959;
+  border-radius: 12px;
+  border: 1px solid #7b62a5;
+}
+
+.page-volunteers .navbar2 a {
+  border-radius: 6px;
+  background: #f5efff;
+  color: #3c2959;
+}
+
+.page-volunteers .navbar2 a:hover {
+  background: #d7c8f0;
+  transform: translateX(1px);
+}
+
+@media (max-width: 900px) {
+  .page-volunteers .page-main { grid-template-columns: 1fr; }
+  .page-volunteers .vol-intro,
+  .page-volunteers .role-board,
+  .page-volunteers .application-path { grid-column: 1 / -1; }
+}
+
+/* Stronger page identity */
+.page-volunteers .vol-intro {
+  border-bottom: 6px solid #8e76bb;
+}
+
+.page-volunteers .role-board {
+  background: #31224a;
+  color: #f5edff;
+}
+
+.page-volunteers .role-board article {
+  background: #4e3a70;
+}

@@ -1,0 +1,269 @@
+.page-home .sidebar-main-content {
+  box-shadow: 0 10px 26px rgba(0,0,0,0.14);
+  animation: homeFadeRise 520ms ease-out;
+}
+
+.page-home .meet-animals {
+  border: 1px solid rgba(11,58,52,0.08);
+  animation: homeFadeRise 700ms ease-out;
+}
+
+.page-home .sidebar-video-card {
+  animation: homeFadeRise 860ms ease-out;
+}
+
+.page-home .quick-booking-card {
+  animation: homeFadeRise 980ms ease-out;
+}
+
+.page-home .floating-row {
+  animation: homeFadeRise 1120ms ease-out;
+}
+
+.page-home .sidebar-main-content h2 {
+  animation: homeSoftGlow 4.6s ease-in-out infinite;
+}
+
+.page-home .sidebar-content-stack > * {
+  animation: homeFadeRise 620ms ease both;
+}
+
+.page-home .sidebar-content-stack > *:nth-child(1) { animation-delay: 120ms; }
+.page-home .sidebar-content-stack > *:nth-child(2) { animation-delay: 220ms; }
+.page-home .sidebar-content-stack > *:nth-child(3) { animation-delay: 320ms; }
+.page-home .sidebar-content-stack > *:nth-child(4) { animation-delay: 420ms; }
+
+.page-home .animal-grid .animal {
+  animation: homeFadeRise 700ms ease both;
+}
+
+.page-home .animal-grid .animal:nth-child(1) { animation-delay: 120ms; }
+.page-home .animal-grid .animal:nth-child(2) { animation-delay: 220ms; }
+.page-home .animal-grid .animal:nth-child(3) { animation-delay: 320ms; }
+.page-home .animal-grid .animal:nth-child(4) { animation-delay: 420ms; }
+
+.page-home .stats-strip .stat {
+  animation: homeBreatheShadow 3.8s ease-in-out infinite;
+}
+
+.page-home .stats-strip .stat:nth-child(2) { animation-delay: 0.45s; }
+.page-home .stats-strip .stat:nth-child(3) { animation-delay: 0.9s; }
+
+.page-home .sidebar-video-wrapper {
+  animation: homeVideoBreathe 5.2s ease-in-out infinite;
+}
+
+.page-home .booking-btn {
+  animation: homeButtonPulse 2.8s ease-in-out infinite;
+}
+
+.page-home .navbar2 a {
+  animation: homeNavBreathe 3.4s ease-in-out infinite;
+}
+
+.page-home .navbar2 li:nth-child(odd) a {
+  animation-delay: 0.22s;
+}
+
+.page-home .navbar2 li:nth-child(even) a {
+  animation-delay: 0.44s;
+}
+
+.page-home .meet-animals {
+  background-image: linear-gradient(120deg, rgba(255,255,255,0.88), rgba(238,246,241,0.94), rgba(255,255,255,0.88));
+  background-size: 220% 220%;
+  animation: homeFadeRise 700ms ease-out, homePanelShimmer 10s ease-in-out infinite;
+}
+
+.page-home .floating-content-left,
+.page-home .floating-content-right {
+  animation: homeCardFloat 6.4s ease-in-out infinite;
+}
+
+.page-home .floating-content-right {
+  animation-delay: 0.9s;
+}
+
+.page-home .side-by-side img:nth-child(1),
+.page-home .floating-images img:nth-child(1) {
+  animation: homeImageDriftA 7.2s ease-in-out infinite;
+}
+
+.page-home .side-by-side img:nth-child(2),
+.page-home .floating-images img:nth-child(2) {
+  animation: homeImageDriftB 8s ease-in-out infinite;
+}
+
+.page-home .booking-details .detail-item {
+  animation: homeDetailPulse 4.2s ease-in-out infinite;
+}
+
+.page-home .booking-details .detail-item:nth-child(2) { animation-delay: 0.5s; }
+.page-home .booking-details .detail-item:nth-child(3) { animation-delay: 1s; }
+
+.page-home .sidebar-content-container-even,
+.page-home .sidebar-content-container-odd,
+.page-home .animal,
+.page-home .stat,
+.page-home .floating-content-left,
+.page-home .floating-content-right {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.page-home .sidebar-content-container-even:hover,
+.page-home .sidebar-content-container-odd:hover,
+.page-home .animal:hover,
+.page-home .stat:hover,
+.page-home .floating-content-left:hover,
+.page-home .floating-content-right:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.16);
+}
+
+.page-home .side-by-side img,
+.page-home .floating-image {
+  transition: transform 260ms ease;
+}
+
+.page-home .side-by-side img:hover,
+.page-home .floating-image:hover {
+  transform: scale(1.015);
+}
+
+@keyframes homeFadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes homeSoftGlow {
+  0% {
+    text-shadow: 0 0 0 rgba(17, 83, 74, 0);
+  }
+  50% {
+    text-shadow: 0 0 14px rgba(17, 83, 74, 0.18);
+  }
+  100% {
+    text-shadow: 0 0 0 rgba(17, 83, 74, 0);
+  }
+}
+
+@keyframes homeBreatheShadow {
+  0% {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  }
+  50% {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+  }
+  100% {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  }
+}
+
+@keyframes homeVideoBreathe {
+  0% {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+  }
+  50% {
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.24);
+  }
+  100% {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+  }
+}
+
+@keyframes homeButtonPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(144, 225, 206, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(144, 225, 206, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(144, 225, 206, 0);
+  }
+}
+
+@keyframes homeNavBreathe {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(2px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes homePanelShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes homeCardFloat {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes homeImageDriftA {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-4px) scale(1.01);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes homeImageDriftB {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(3px) scale(1.01);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes homeDetailPulse {
+  0% {
+    background: rgba(255, 255, 255, 0.1);
+  }
+  50% {
+    background: rgba(255, 255, 255, 0.2);
+  }
+  100% {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-home * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

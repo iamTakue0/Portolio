@@ -1,0 +1,104 @@
+.page-safari .page-main {
+  display: grid;
+  grid-template-columns: 220px 1.4fr 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.page-safari .safari-hero {
+  grid-column: 2 / 4;
+}
+
+.page-safari .safari-packages {
+  grid-column: 2 / 3;
+}
+
+.page-safari .safari-schedule {
+  grid-column: 3 / 4;
+}
+
+.page-safari .safari-hero,
+.page-safari .safari-packages,
+.page-safari .safari-schedule {
+  background: #fff7eb;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 18px rgba(110, 77, 31, 0.14);
+}
+
+.page-safari .safari-packages {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.page-safari .safari-packages article {
+  background: #f6e6c8;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.page-safari .schedule-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.page-safari .schedule-grid div {
+  background: #f5e2bd;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.page-safari .safari-schedule img {
+  width: 100%;
+  border-radius: 10px;
+  height: 210px;
+  object-fit: cover;
+}
+
+.page-safari .navbar2 {
+  position: sticky;
+  top: 10px;
+  background: #5d4217;
+  border-radius: 10px;
+}
+
+.page-safari .navbar2 a {
+  border-radius: 10px;
+  background: #fff4dd;
+  color: #5d4217;
+  border: 1px solid #d4b37d;
+}
+
+.page-safari .navbar2 a:hover {
+  background: #f3d9ab;
+  transform: translateX(2px);
+}
+
+@media (max-width: 900px) {
+  .page-safari .page-main { grid-template-columns: 1fr; }
+  .page-safari .safari-hero,
+  .page-safari .safari-packages,
+  .page-safari .safari-schedule { grid-column: 1 / -1; }
+  .page-safari .schedule-grid { grid-template-columns: 1fr; }
+}
+
+/* Stronger page identity */
+.page-safari .safari-hero {
+  border-bottom: 6px solid #b9883d;
+}
+
+.page-safari .safari-packages article {
+  border-radius: 14px;
+  border: 1px solid #d9ba7e;
+}
+
+.page-safari .schedule-grid div strong {
+  display: inline-block;
+  background: #c98f3a;
+  color: #ffffff;
+  padding: 3px 7px;
+  border-radius: 999px;
+}

@@ -1,0 +1,92 @@
+.page-contact .page-main {
+  display: grid;
+  grid-template-columns: 220px 1.2fr 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.page-contact .contact-card {
+  grid-column: 2 / 4;
+}
+
+.page-contact .faq-card {
+  grid-column: 2 / 3;
+}
+
+.page-contact .map-card {
+  grid-column: 3 / 4;
+}
+
+.page-contact .contact-card,
+.page-contact .faq-card,
+.page-contact .map-card {
+  background: #f6ffff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 18px rgba(36, 97, 110, 0.14);
+}
+
+.page-contact .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.page-contact .contact-grid div {
+  background: #dff1f3;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.page-contact details {
+  background: #e8f6f7;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.page-contact .map-card iframe {
+  width: 100%;
+  min-height: 360px;
+  border: 0;
+  border-radius: 10px;
+}
+
+.page-contact .navbar2 {
+  position: sticky;
+  top: 12px;
+  background: #1f6572;
+  border-radius: 14px;
+}
+
+.page-contact .navbar2 a {
+  border-radius: 8px;
+  background: #effcfe;
+  color: #1f6572;
+}
+
+.page-contact .navbar2 a:hover {
+  background: #cdeef2;
+}
+
+@media (max-width: 900px) {
+  .page-contact .page-main { grid-template-columns: 1fr; }
+  .page-contact .contact-card,
+  .page-contact .faq-card,
+  .page-contact .map-card { grid-column: 1 / -1; }
+  .page-contact .contact-grid { grid-template-columns: 1fr; }
+}
+
+/* Stronger page identity */
+.page-contact .contact-card {
+  border-top: 6px solid #4f95a3;
+}
+
+.page-contact details summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.page-contact .map-card {
+  outline: 2px solid #a7d6dc;
+}
